@@ -47,5 +47,3 @@ My main focus areas include:
 GitHub: https://github.com/iwakkk
 
 ---
-
-✨ Always learning, building, and improving.
