@@ -45,5 +45,5 @@ My main focus areas include:
 ## 📫 Contact
 
 GitHub: https://github.com/iwakkk
-
+Email: edwardsuwandi1402@gmail.com
 ---
