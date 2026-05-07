@@ -1,20 +1,21 @@
 # Hi 👋, I'm Edward
 
-💻 iOS Developer | SwiftUI Enthusiast  
+💻 iOS Developer | Interested in Data Science  
 📱 Focused on building clean, modern, and user-friendly mobile applications  
-🚀 Interested in Apple ecosystem technologies and real-world problem solving  
+🚀 Passionate about learning real-world software development and problem solving  
 
 ---
 
 ## 🧠 About Me
 
-I am passionate about iOS development and enjoy learning how to build real applications using Apple technologies.
+I am an iOS developer who enjoys building practical applications using Apple technologies.  
+I also have an interest in data science and machine learning, and I am currently exploring it while strengthening my core development skills.
 
 My main focus areas include:
-- Swift & SwiftUI development
-- Building clean and scalable iOS apps
-- Data-driven applications
-- Learning software engineering best practices
+- iOS development using Swift & SwiftUI  
+- Building real-world mobile applications  
+- Learning software engineering best practices  
+- Exploring data science and machine learning concepts  
 
 ---
 
@@ -22,7 +23,9 @@ My main focus areas include:
 
 - Swift
 - SwiftUI
-- UIKit (basic understanding)
+- MVVM Architecture
+- UIKit
+- Python (learning)
 - CoreML
 - Supabase
 - Xcode
@@ -32,10 +35,10 @@ My main focus areas include:
 ## 📊 Interests
 
 - iOS App Development
-- Machine Learning
-- Data Analysis
 - Software Engineering
-- Continuous learning & improving skills
+- Data Science (Exploration)
+- Machine Learning (Exploration)
+- Problem Solving
 
 ---
 
